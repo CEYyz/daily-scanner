@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="zh-TW"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日機會分析 2026-11-30 03:55</title>
+<style>
+:root{--bg:#0f1117;--card:#1a1d27;--card2:#22263a;--text:#e8eaf0;--muted:#8890a4;--border:#2e3450;--green:#1a9e5c;--red:#d9534f;--yellow:#f0ad4e;--blue:#3a7bd5;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI','PingFang TC',sans-serif;padding:20px;max-width:1400px;margin:0 auto;}
+h1{font-size:1.6rem;font-weight:800;margin-bottom:4px;}
+h2{font-size:1.05rem;font-weight:700;color:var(--muted);margin:28px 0 12px;border-left:3px solid var(--blue);padding-left:10px;text-transform:uppercase;letter-spacing:0.05em;}
+h3{font-size:0.88rem;font-weight:600;color:var(--muted);margin:14px 0 8px;}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border);}
+.date{color:var(--muted);font-size:0.85rem;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:0.85rem;}
+th{background:var(--card2);color:var(--muted);padding:10px 12px;text-align:left;font-weight:600;white-space:nowrap;}
+td{padding:9px 12px;border-bottom:1px solid var(--border);vertical-align:middle;}
+tr:hover td{background:var(--card2);}
+.tl-badge{display:inline-block;padding:2px 8px;border-radius:10px;color:#fff;font-size:0.75rem;font-weight:600;white-space:nowrap;}
+.rating-badge{display:inline-block;padding:2px 10px;border-radius:10px;color:#fff;font-size:0.78rem;font-weight:700;}
+.rsi-badge{display:inline-block;padding:2px 8px;border-radius:8px;font-size:0.75rem;font-weight:600;}
+.rsi-overbought{background:#d9534f22;color:#d9534f;border:1px solid #d9534f44;}
+.rsi-oversold{background:#1a9e5c22;color:#1a9e5c;border:1px solid #1a9e5c44;}
+.rsi-normal{background:#88888822;color:#aaa;border:1px solid #88888844;}
+.crypto-row{display:flex;gap:12px;flex-wrap:wrap;}
+.crypto-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;min-width:140px;flex:1;text-align:center;}
+.crypto-name{font-weight:800;font-size:1.05rem;}
+.crypto-price{color:var(--muted);font-size:0.85rem;margin:3px 0;}
+.stock-detail{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:12px;}
+.stock-detail-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px;}
+.stock-code{font-size:1.05rem;font-weight:800;margin-right:6px;}
+.stock-name{color:var(--muted);margin-right:6px;font-size:0.9rem;}
+.entry-box{background:var(--card2);border:1px solid;border-radius:8px;padding:12px;margin-bottom:12px;}
+.analysis-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;}
+.analysis-card{background:var(--card2);border-radius:8px;padding:12px;}
+.analysis-face{font-weight:700;margin-bottom:8px;color:var(--blue);font-size:0.85rem;}
+.analysis-row{font-size:0.8rem;margin-bottom:5px;display:flex;gap:6px;line-height:1.4;}
+.al{color:var(--muted);min-width:28px;flex-shrink:0;}
+.trend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;}
+.trend-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px;}
+.trend-header{display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.88rem;}
+.trend-cat{font-weight:700;}
+.trend-bar-bg{background:#2e3450;border-radius:4px;height:5px;margin:5px 0;}
+.trend-bar{height:5px;border-radius:4px;}
+.shopee-cat{font-weight:700;color:var(--yellow);margin:10px 0 5px;font-size:0.85rem;}
+.shopee-item{display:flex;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--border);font-size:0.8rem;}
+.shopee-rank{color:var(--muted);min-width:22px;}
+.shopee-name{flex:1;}
+.shopee-price{color:var(--green);font-weight:600;}
+.shopee-sold{color:var(--muted);min-width:55px;text-align:right;}
+.social-item{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--border);font-size:0.82rem;line-height:1.4;}
+.social-src{display:inline-block;padding:1px 7px;border-radius:8px;background:var(--blue);color:#fff;font-size:0.7rem;white-space:nowrap;flex-shrink:0;margin-top:1px;}
+.news-item{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--border);font-size:0.83rem;}
+.news-src{display:inline-block;padding:2px 8px;border-radius:8px;color:#fff;font-size:0.7rem;white-space:nowrap;flex-shrink:0;}
+.news-title{line-height:1.4;}
+.hot-row{display:flex;align-items:center;gap:10px;margin-bottom:7px;font-size:0.85rem;}
+.hot-cat{min-width:90px;font-weight:600;}
+.hot-bar-bg{flex:1;background:#2e3450;border-radius:4px;height:7px;}
+.hot-bar{height:7px;border-radius:4px;background:var(--blue);}
+.hot-n{color:var(--muted);min-width:40px;text-align:right;}
+.deal-item{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--border);font-size:0.8rem;}
+.deal-score{color:var(--green);font-weight:700;min-width:60px;flex-shrink:0;}
+.deal-sub{color:var(--blue);min-width:90px;flex-shrink:0;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;}
+@media(max-width:900px){.two-col,.three-col{grid-template-columns:1fr;}}
+</style></head><body>
+
+<div class="header">
+  <div><h1>📊 每日機會分析報告</h1><div class="date">2026-11-30 03:55</div></div>
+</div>
+
+<h2>🌕 Crypto 三線 + 買入點</h2>
+<div class="crypto-row"></div>
+
+<h2>📈 股票評級總表</h2>
+<div class="table-wrap"><table>
+  <thead><tr><th>標的</th><th>價格</th><th>漲跌</th><th>三線</th><th>RSI</th><th>外資</th><th>量能</th><th>評級</th><th>買入點</th></tr></thead>
+  <tbody>
+        <tr>
+          <td><b>00631L.TW</b><br><small style="color:#888">元大台灣50正2</small></td>
+          <td>$27.51</td>
+          <td style="color:#1a9e5c;font-weight:700">+8.31%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 45</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#1a9e5c">1.8x</td>
+          <td><span class="rating-badge" style="background:#5cb85c">稍強★★</span></td>
+          <td style="color:#f0ad4e;font-size:0.8rem">🎯🎯 兩條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>MU</b><br><small style="color:#888">美光</small></td>
+          <td>$646.95</td>
+          <td style="color:#1a9e5c;font-weight:700">+7.60%</td>
+          <td><span class="tl-badge" style="background:#d9534f">三線空頭</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 47</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#d9534f">迴避</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>3017.TW</b><br><small style="color:#888">奇鋐</small></td>
+          <td>$3,010.00</td>
+          <td style="color:#1a9e5c;font-weight:700">+7.31%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 54</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#555;font-size:0.8rem"></td>
+        </tr>
+        <tr>
+          <td><b>AMD</b><br><small style="color:#888">AMD</small></td>
+          <td>$424.54</td>
+          <td style="color:#1a9e5c;font-weight:700">+4.56%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 47</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>LRCX</b><br><small style="color:#888">科林研發</small></td>
+          <td>$192.69</td>
+          <td style="color:#1a9e5c;font-weight:700">+4.15%</td>
+          <td><span class="tl-badge" style="background:#d9534f">三線空頭</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 47</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#d9534f">迴避</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>2308.TW</b><br><small style="color:#888">台達電</small></td>
+          <td>$1,170.00</td>
+          <td style="color:#1a9e5c;font-weight:700">+4.00%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 43</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.9x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#555;font-size:0.8rem"></td>
+        </tr>
+        <tr>
+          <td><b>2330.TW</b><br><small style="color:#888">台積電</small></td>
+          <td>$2,265.00</td>
+          <td style="color:#1a9e5c;font-weight:700">+3.90%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 49</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.6x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#555;font-size:0.8rem"></td>
+        </tr>
+        <tr>
+          <td><b>TSM</b><br><small style="color:#888">台積電ADR</small></td>
+          <td>$353.34</td>
+          <td style="color:#1a9e5c;font-weight:700">+3.21%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 45</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>3293.TWO</b><br><small style="color:#888">鈊象電子</small></td>
+          <td>$806.00</td>
+          <td style="color:#1a9e5c;font-weight:700">+3.20%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 58</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.8x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#555;font-size:0.8rem"></td>
+        </tr>
+        <tr>
+          <td><b>GEV</b><br><small style="color:#888">GE Vernova</small></td>
+          <td>$735.31</td>
+          <td style="color:#5cb85c;font-weight:700">+2.84%</td>
+          <td><span class="tl-badge" style="background:#d9534f">三線空頭</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 45</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">0.7x</td>
+          <td><span class="rating-badge" style="background:#d9534f">迴避</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>00910.TW</b><br><small style="color:#888">第一金太空衛星</small></td>
+          <td>$47.82</td>
+          <td style="color:#5cb85c;font-weight:700">+2.62%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 34</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.3x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>0056.TW</b><br><small style="color:#888">元大高股息</small></td>
+          <td>$48.00</td>
+          <td style="color:#5cb85c;font-weight:700">+2.19%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 41</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.5x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>2317.TW</b><br><small style="color:#888">鴻海</small></td>
+          <td>$223.50</td>
+          <td style="color:#5cb85c;font-weight:700">+2.05%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 41</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.4x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>00878.TW</b><br><small style="color:#888">國泰永續高股息</small></td>
+          <td>$29.70</td>
+          <td style="color:#5cb85c;font-weight:700">+1.50%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 42</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.5x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>6111.TWO</b><br><small style="color:#888">6111擎亞</small></td>
+          <td>$31.35</td>
+          <td style="color:#5cb85c;font-weight:700">+1.13%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 57</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.5x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#555;font-size:0.8rem"></td>
+        </tr>
+        <tr>
+          <td><b>NVDA</b><br><small style="color:#888">NVIDIA</small></td>
+          <td>$150.49</td>
+          <td style="color:#5cb85c;font-weight:700">+0.80%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 36</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#ccc">1.1x</td>
+          <td><span class="rating-badge" style="background:#f0ad4e">中性★</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>00919.TW</b><br><small style="color:#888">群益台灣精選高息</small></td>
+          <td>$28.86</td>
+          <td style="color:#5cb85c;font-weight:700">+0.49%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 41</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.4x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>00713.TW</b><br><small style="color:#888">元大高息低波</small></td>
+          <td>$60.00</td>
+          <td style="color:#5cb85c;font-weight:700">+0.42%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 42</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.3x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>2530.TW</b><br><small style="color:#888">華建</small></td>
+          <td>$18.25</td>
+          <td style="color:#5cb85c;font-weight:700">+0.27%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-normal">RSI 50</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.1x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr>
+        <tr>
+          <td><b>00909.TW</b><br><small style="color:#888">國泰智能電動車ETF</small></td>
+          <td>$30.49</td>
+          <td style="color:#e8834a;font-weight:700">-0.88%</td>
+          <td><span class="tl-badge" style="background:#f0ad4e">多空分歧</span></td>
+          <td><span class="rsi-badge rsi-oversold">RSI 25</span></td>
+          <td style="color:#888"></td>
+          <td style="color:#888">0.3x</td>
+          <td><span class="rating-badge" style="background:#e8834a">偏弱</span></td>
+          <td style="color:#3a7bd5;font-size:0.8rem">🎯 一條件滿足</td>
+        </tr></tbody>
+</table></div>
+
+<h2>📝 個股詳細分析（技術/基本/籌碼 + 買入點）</h2>
+
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00631L.TW</span>
+              <span class="stock-name">元大台灣50正2</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+8.31%  $27.51</div>
+              <span class="rating-badge" style="background:#5cb85c">稍強★★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#f0ad4e">
+            <div style="font-weight:700;color:#f0ad4e;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $27.6（距離-0.3%）</div><div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>MACD金叉+放量</b>：🎯 MACD剛金叉 + 放量1.8x，買入信號最強</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（45），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#f0ad4e">$20.9 ~ $21.3</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$20.4</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$33.2</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置47%，RSI 45</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 20.5，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能1.8x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>放量資金流入</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>放量上漲籌碼偏多</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">MU</span>
+              <span class="stock-name">美光</span>
+              <span class="tl-badge" style="background:#d9534f">三線空頭</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+7.60%  $646.95</div>
+              <span class="rating-badge" style="background:#d9534f">迴避</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $728.4（距離-11.2%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -4.91）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（47），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$545.4 ~ $556.4</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$531.7</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$906.5</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↓週↓月↓，MA20下方，52W位置41%，RSI 47</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>三線同向向下，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>趨勢+動能雙弱</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 8.1，EPS 79.98，營收 379%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE偏低估值便宜，高速成長379%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.0，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">3017.TW</span>
+              <span class="stock-name">奇鋐</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+7.31%  $3,010.00</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#555">
+            <div style="font-weight:700;color:#555;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>支撐位</b>：None</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.7x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（54），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#555">$1,995.0 ~ $2,035.1</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$1,944.8</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$3,115.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，MA20上方，52W位置72%，RSI 54</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 33.6，EPS 89.52，營收 52%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，高速成長52%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.6，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">AMD</span>
+              <span class="stock-name">AMD</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+4.56%  $424.54</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $482.1（距離-11.9%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -8.94）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（47），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$368.5 ~ $376.0</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$359.3</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$594.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↓週↓月↑，MA20下方，52W位置50%，RSI 47</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 90.7，EPS 4.68，營收 45%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE偏高需高成長支撐，穩定成長45%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 2.0，偏貴</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">LRCX</span>
+              <span class="stock-name">科林研發</span>
+              <span class="tl-badge" style="background:#d9534f">三線空頭</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+4.15%  $192.69</div>
+              <span class="rating-badge" style="background:#d9534f">迴避</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $212.4（距離-9.3%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.04）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（47），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$170.7 ~ $174.1</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$166.4</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$244.5</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↓週↓月↓，空頭排列，52W位置14%，RSI 47</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>三線同向向下，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>趨勢+動能雙弱</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 28.7，EPS 6.71，營收 54%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，高速成長54%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.5，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">2308.TW</span>
+              <span class="stock-name">台達電</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+4.00%  $1,170.00</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#555">
+            <div style="font-weight:700;color:#555;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>支撐位</b>：None</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.9x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 43</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#555">$859.7 ~ $877.0</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$838.1</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$1,355.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20上方，52W位置18%，RSI 43</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 35.3，EPS 33.24，營收 31%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，穩定成長31%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 1.1，中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.9x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">2330.TW</span>
+              <span class="stock-name">台積電</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+3.90%  $2,265.00</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#555">
+            <div style="font-weight:700;color:#555;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>支撐位</b>：None</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.6x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（49），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#555">$1,960.2 ~ $1,999.5</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$1,910.9</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$2,395.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20上方，52W位置73%，RSI 49</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 23.2，EPS 97.47，營收 51%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，高速成長51%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.5，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.6x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">TSM</span>
+              <span class="stock-name">台積電ADR</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+3.21%  $353.34</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $375.6（距離-5.9%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -1.91）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 45</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$316.9 ~ $323.3</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$308.9</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$418.1</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置37%，RSI 45</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 22.2，EPS 15.93，營收 51%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，高速成長51%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.4，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">3293.TWO</span>
+              <span class="stock-name">鈊象電子</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#1a9e5c">+3.20%  $806.00</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#555">
+            <div style="font-weight:700;color:#555;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>支撐位</b>：None</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.8x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 58</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#555">$694.5 ~ $708.5</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$677.1</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$816.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，多頭排列，52W位置93%，RSI 58</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>接近52週高點，追高謹慎</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 17.9，EPS 44.95，營收 25%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，穩定成長25%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.7，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.8x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">GEV</span>
+              <span class="stock-name">GE Vernova</span>
+              <span class="tl-badge" style="background:#d9534f">三線空頭</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+2.84%  $735.31</div>
+              <span class="rating-badge" style="background:#d9534f">迴避</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $788.5（距離-6.8%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -2.60）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 45</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$668.4 ~ $681.9</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$651.6</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$929.8</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↓週↓月↓，MA20下方，52W位置26%，RSI 45</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>三線同向向下，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>趨勢+動能雙弱</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 19.3，EPS 38.09，營收 27%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，穩定成長27%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.7，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.7x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00910.TW</span>
+              <span class="stock-name">第一金太空衛星</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+2.62%  $47.82</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $48.7（距離-1.8%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.09）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 34</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$41.7 ~ $42.5</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$41.9</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$54.8</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置21%，RSI 34</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 19.3，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.3x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">0056.TW</span>
+              <span class="stock-name">元大高股息</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+2.19%  $48.00</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $49.8（距離-3.6%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.13）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 41</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$43.7 ~ $44.6</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$42.6</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$55.4</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，MA20下方，52W位置61%，RSI 41</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 15.7，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.5x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">2317.TW</span>
+              <span class="stock-name">鴻海</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+2.05%  $223.50</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $226.8（距離-1.4%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.01）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 41</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$200.3 ~ $204.3</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$197.9</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$250.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置34%，RSI 41</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 13.6，EPS 16.42，營收 46%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE偏低估值便宜，穩定成長46%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.3，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.4x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00878.TW</span>
+              <span class="stock-name">國泰永續高股息</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+1.50%  $29.70</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $30.7（距離-3.1%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.07）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 42</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$27.4 ~ $27.9</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$26.7</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$33.4</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，MA20下方，52W位置70%，RSI 42</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 15.9，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.5x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">6111.TWO</span>
+              <span class="stock-name">6111擎亞</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+1.13%  $31.35</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#555">
+            <div style="font-weight:700;color:#555;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>支撐位</b>：None</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.5x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 57</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#555">$25.6 ~ $26.1</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$25.0</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$34.9</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20上方，52W位置22%，RSI 57</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 無，EPS -2.54，營收 47%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>穩定成長47%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.5x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">NVDA</span>
+              <span class="stock-name">NVIDIA</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+0.80%  $150.49</div>
+              <span class="rating-badge" style="background:#f0ad4e">中性★</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $169.3（距離-11.1%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.09）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 36</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$123.9 ~ $126.4</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$120.8</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$210.0</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置22%，RSI 36</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 16.0，EPS 9.38，營收 103%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理，高速成長103%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>PEG 0.2，便宜</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能1.1x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>量能正常</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00919.TW</span>
+              <span class="stock-name">群益台灣精選高息</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+0.49%  $28.86</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $29.9（距離-3.5%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.10）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 41</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$26.3 ~ $26.8</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$25.7</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$32.5</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，MA20下方，52W位置70%，RSI 41</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 13.7，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE偏低估值便宜</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.4x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00713.TW</span>
+              <span class="stock-name">元大高息低波</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+0.42%  $60.00</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $61.7（距離-2.7%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.21）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：RSI 42</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$57.2 ~ $58.4</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$55.8</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$65.8</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，空頭排列，52W位置66%，RSI 42</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 16.1，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE合理</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.3x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">2530.TW</span>
+              <span class="stock-name">華建</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#5cb85c">+0.27%  $18.25</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $18.2（距離0.4%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：➡️ MACD向上但未放量（0.1x）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：➡️ RSI在50附近（50），方向待確認</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$16.7 ~ $17.0</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$16.2</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$19.5</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↑，MA20上方，52W位置12%，RSI 50</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，MACD金叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>訊號混合</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 無，EPS -0.23，營收 -99%</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>營收衰退-99%</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.1x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+        <div class="stock-detail">
+          <div class="stock-detail-header">
+            <div>
+              <span class="stock-code">00909.TW</span>
+              <span class="stock-name">國泰智能電動車ETF</span>
+              <span class="tl-badge" style="background:#f0ad4e">多空分歧</span>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:1.2rem;font-weight:700;color:#e8834a">-0.88%  $30.49</div>
+              <span class="rating-badge" style="background:#e8834a">偏弱</span>
+            </div>
+          </div>
+          <div class="entry-box" style="border-color:#3a7bd5">
+            <div style="font-weight:700;color:#3a7bd5;margin-bottom:6px">🎯 買入點分析</div>
+            <div style="color:#1a9e5c;font-size:0.82rem;margin:3px 0">✅ <b>支撐位</b>：👀 貼近MA20支撐 $33.9（距離-10.0%）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>MACD金叉+放量</b>：❌ MACD向下（histogram -0.08）</div><div style="color:#888;font-size:0.82rem;margin:3px 0">⭕ <b>RSI穿越50</b>：💡 RSI超賣（25），等止跌再進</div>
+            <div style="margin-top:8px;font-size:0.82rem">
+              <span style="color:#888">進場參考區間：</span><b style="color:#3a7bd5">$27.6 ~ $28.2</b>
+              <span style="color:#888;margin-left:12px">止損參考：</span><b style="color:#d9534f">$27.7</b>
+              <span style="color:#888;margin-left:12px">近期壓力：</span><b style="color:#f0ad4e">$38.4</b>
+            </div>
+          </div>
+          <div class="analysis-grid">
+            <div class="analysis-card">
+              <div class="analysis-face">📈 技術面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>日↑週↓月↓，MA20下方，52W位置8%，RSI 25</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>多空分歧，RSI超賣(25)，MACD死叉</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>接近52週低點</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">等方向明朗</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">💰 基本面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>PE 13.6，EPS --，營收 無</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>PE偏低估值便宜</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>數據不足</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">搭配技術面進出</span></div>
+            </div>
+            <div class="analysis-card">
+              <div class="analysis-face">🔬 籌碼面</div>
+              <div class="analysis-row"><span class="al">情況</span><span>量能0.3x，外資盤後更新</span></div>
+              <div class="analysis-row"><span class="al">分析</span><span>縮量觀望</span></div>
+              <div class="analysis-row"><span class="al">結果</span><span><b>籌碼中性</b></span></div>
+              <div class="analysis-row"><span class="al">建議</span><span style="color:#5cb85c">放量方向可信度高</span></div>
+            </div></div></div>
+
+<h2>🌟 生活熱門趨勢（食衣住行娛樂）</h2>
+<h3>Google Trends 台灣 — 各生活類別搜尋熱度（7天）</h3>
+<div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">居家生活</span><span style="color:#1a9e5c;font-weight:700">+7%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:33%;background:#1a9e5c"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:33  最熱：<b style="color:#fff">家具</b></div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">健康運動</span><span style="color:#d9534f;font-weight:700">-13%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:32%;background:#d9534f"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:32  最熱：<b style="color:#fff">健身</b></div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">旅遊交通</span><span style="color:#d9534f;font-weight:700">-17%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:30%;background:#d9534f"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:30  最熱：<b style="color:#fff">機票</b></div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">娛樂3C</span><span style="color:#d9534f;font-weight:700">-32%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:23%;background:#d9534f"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:23  最熱：<b style="color:#fff">遊戲</b></div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">服飾美妝</span><span style="color:#d9534f;font-weight:700">-14%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:21%;background:#d9534f"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:21  最熱：<b style="color:#fff">穿搭</b></div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-header"><span class="trend-cat">食品飲料</span><span style="color:#d9534f;font-weight:700">-27%</span></div>
+          <div class="trend-bar-bg"><div class="trend-bar" style="width:8%;background:#d9534f"></div></div>
+          <div style="color:#888;font-size:0.78rem">熱度:8  最熱：<b style="color:#fff">美食</b></div>
+        </div></div>
+
+<div class="three-col" style="margin-top:14px">
+  <div class="card"><h3>💬 Dcard 熱門討論</h3><div style="color:var(--muted)">未取得</div></div>
+  <div class="card"><h3>📋 PTT 熱門</h3><div class="social-item"><span class="social-src">PTT/Gossiping</span>[] Re: [問卦] 小商人派女郎出來其實不是正向發展</div><div class="social-item"><span class="social-src">PTT/Gossiping</span>[] Re: [問卦] 小商人派女郎出來其實不是正向發展</div><div class="social-item"><span class="social-src">PTT/Gossiping</span>[8] [新聞] 蘿莉塔拿「沈伯洋性向」開玩笑遭炎上！</div><div class="social-item"><span class="social-src">PTT/Gossiping</span>[3] [問卦] 奶被螃蟹攻擊有多痛?</div><div class="social-item"><span class="social-src">PTT/Gossiping</span>[] Re: [新聞]鄭麗文遭逼宮！李乾龍緩頰喊「她苦在心裡</div><div class="social-item"><span class="social-src">PTT/Stock</span>[69] [新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考</div><div class="social-item"><span class="social-src">PTT/Stock</span>[42] [請益] 不忙著後空翻，日本機器人股價卻先飛了？</div><div class="social-item"><span class="social-src">PTT/Stock</span>[66] [新聞] 川普再讚黃仁勳偉大人才 加碼爆料還有2款新</div></div>
+  <div class="card"><h3>📺 YouTube 台灣熱門</h3><div style="color:var(--muted)">未取得</div></div>
+</div>
+
+<div class="two-col" style="margin-top:14px">
+  <div class="card"><h3>🎵 TikTok 熱門話題</h3><div class="social-item"><span class="social-src">TikTok</span>Short videos overtake social media as top media format in Ta</div><div class="social-item"><span class="social-src">TikTok</span>Beyond Pop-Culture: Towards Integrating Taiwanese Into Daily</div><div class="social-item"><span class="social-src">TikTok</span>Seeing is not believing (part II) - AI videos spread during </div><div class="social-item"><span class="social-src">TikTok</span>Threads在紅什麼，台灣人超瘋「脆」引起祖克柏關注？</div></div>
+  <div class="card"><h3>💬 Reddit 本週熱賣（真實讚數）</h3><div style="color:var(--muted)">未取得</div></div>
+</div>
+
+<div class="card" style="margin-top:14px"><h3>🛍️ Shopee 台灣熱銷（具體商品）</h3><div style="color:var(--muted)">未取得</div></div>
+
+<h2>🌏 四國消息面</h2>
+<div class="two-col">
+  <div class="card"><h3>四國共同話題熱度</h3><div class="hot-row"><span class="hot-cat">AI/科技</span><div class="hot-bar-bg"><div class="hot-bar" style="width:100.0%"></div></div><span class="hot-n">4/4</span></div><div class="hot-row"><span class="hot-cat">ETF/基金</span><div class="hot-bar-bg"><div class="hot-bar" style="width:50.0%"></div></div><span class="hot-n">2/4</span></div><div class="hot-row"><span class="hot-cat">總經/利率</span><div class="hot-bar-bg"><div class="hot-bar" style="width:50.0%"></div></div><span class="hot-n">2/4</span></div></div>
+  <div class="card"><h3>今日重要新聞</h3><div class="news-item"><span class="news-src" style="background:#1a9e5c">🇹🇼 台灣</span><span class="news-title">雲林完成638個票匭查封 2選舉名冊、3袋用餘票未尋獲 | 地方</span></div><div class="news-item"><span class="news-src" style="background:#e8834a">🇯🇵 日本</span><span class="news-title">スペイン総選挙 サンチェス政権敗北 2つの右派政党の過半数が確実 約8年ぶりに政権交代の可能性（テレビ朝日系（ANN））</span></div><div class="news-item"><span class="news-src" style="background:#3a7bd5">🇰🇷 韓國</span><span class="news-title">[속보] 세종 중학교 외부인 침입해 교직원 2명에 흉기…1명 심정지</span></div><div class="news-item"><span class="news-src" style="background:#5a5a9e">🇺🇸 美國</span><span class="news-title">Right-Wing Bloc Wins Spanish Election, Defeating Sánchez</span></div><div class="news-item"><span class="news-src" style="background:#1a9e5c">🇹🇼 台灣</span><span class="news-title">何欣純勝選台中市長 鍾沛君點出江啟臣敗選2關鍵</span></div><div class="news-item"><span class="news-src" style="background:#e8834a">🇯🇵 日本</span><span class="news-title">自民・小野寺税制調査会長、問責案否決の関文科相に「国民の疑念晴らすためにもさらなる説明が必要」</span></div><div class="news-item"><span class="news-src" style="background:#3a7bd5">🇰🇷 韓國</span><span class="news-title">‘당원권 정지 2년’ 최민희 “정치적 사망선고…할 수 있는 모든 것 하겠다”</span></div><div class="news-item"><span class="news-src" style="background:#5a5a9e">🇺🇸 美國</span><span class="news-title">Elon Musk must answer for Iran’s Starlink use, key House Democrat says</span></div><div class="news-item"><span class="news-src" style="background:#1a9e5c">🇹🇼 台灣</span><span class="news-title">國民黨慘丟6縣市！陳揮文喊「鄭麗文辭黨主席」：連辭職速度都輸民進黨</span></div><div class="news-item"><span class="news-src" style="background:#e8834a">🇯🇵 日本</span><span class="news-title">北朝鮮の金正恩総書記が訪中へ 中国が発表 習近平氏が招待</span></div><div class="news-item"><span class="news-src" style="background:#3a7bd5">🇰🇷 韓國</span><span class="news-title">“김정은, 시진핑 초청으로 국빈 방문 예정”</span></div><div class="news-item"><span class="news-src" style="background:#5a5a9e">🇺🇸 美國</span><span class="news-title">Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement</span></div><div class="news-item"><span class="news-src" style="background:#1a9e5c">🇹🇼 台灣</span><span class="news-title">針對台灣九合一選舉結果 大陸國台辦說話了</span></div><div class="news-item"><span class="news-src" style="background:#e8834a">🇯🇵 日本</span><span class="news-title">ネタニヤフ氏が野党に大連立提案、条件は「首相の輪番制」…アイゼンコット氏は「２４時間で見極める」（読売新聞オンライン）</span></div><div class="news-item"><span class="news-src" style="background:#3a7bd5">🇰🇷 韓國</span><span class="news-title">[단독]법관대표회의서 “법관 탄핵 반대 입장 내야” 안건 제안···채택 여부 주목</span></div></div>
+</div>
+
+</body></html>
