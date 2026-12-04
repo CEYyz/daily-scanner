@@ -1,0 +1,134 @@
+11:24:21  INFO  ======================================================================
+11:24:21  INFO  🔥  每日機會分析系統 v10
+11:24:21  INFO  📅  2026-12-04 11:24
+11:24:21  INFO  ======================================================================
+11:24:21  INFO  
+① 🌕  CRYPTO
+11:24:22  ERROR    BTC-USD: float() argument must be a string or a real number, not 'Series'
+11:24:23  ERROR    ETH-USD: float() argument must be a string or a real number, not 'Series'
+11:24:24  ERROR    SOL-USD: float() argument must be a string or a real number, not 'Series'
+11:24:24  ERROR    BNB-USD: float() argument must be a string or a real number, not 'Series'
+11:24:25  ERROR    XRP-USD: float() argument must be a string or a real number, not 'Series'
+11:24:25  INFO    ✅ Crypto 0 筆
+11:24:25  INFO  
+② 📈  股票
+11:24:26  INFO    [台] 3293.TWO     鈊象電子         $    801.00  -1.84% 偏多
+11:24:26  INFO             買入點：— 目前無買入信號  進場區：$732.3 ~ $747.0  止損：$713.9
+11:24:27  INFO    [台] 00909.TW     國泰智能電動車ETF   $     30.66  -5.95% 多空分歧
+11:24:27  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$27.4 ~ $27.9  止損：$27.7
+11:24:28  INFO    [台] 0056.TW      元大高股息        $     48.22  -1.57% 多空分歧
+11:24:28  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$43.7 ~ $44.6  止損：$42.6
+11:24:29  INFO    [台] 6111.TWO     6111擎亞       $     30.90  +0.49% 偏空
+11:24:29  INFO             買入點：— 目前無買入信號  進場區：$26.2 ~ $26.7  止損：$25.5
+11:24:30  INFO    [台] 00878.TW     國泰永續高股息      $     29.26  -1.71% 三線空頭
+11:24:30  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$27.4 ~ $27.9  止損：$26.7
+11:24:31  INFO    [台] 3017.TW      奇鋐           $  2,855.00  -6.24% 偏空
+11:24:31  INFO             買入點：— 目前無買入信號  進場區：$1,995.0 ~ $2,035.1  止損：$1,944.8
+11:24:32  INFO    [台] 00713.TW     元大高息低波       $     59.55  -0.58% 多空分歧
+11:24:32  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$57.1 ~ $58.2  止損：$55.8
+11:24:33  INFO    [台] 00919.TW     群益台灣精選高息     $     28.05  -2.09% 三線空頭
+11:24:33  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$26.3 ~ $26.8  止損：$25.7
+11:24:34  INFO    [美] NVDA         NVIDIA       $    150.57  -0.76% 多空分歧
+11:24:34  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$123.7 ~ $126.2  止損：$120.6
+11:24:35  INFO    [美] GEV          GE Vernova   $    841.39  +2.70% 多空分歧
+11:24:35  INFO             買入點：— 目前無買入信號  進場區：$668.4 ~ $681.9  止損：$651.6
+11:24:36  INFO    [台] 2330.TW      台積電          $  2,260.00  -2.38% 多空分歧
+11:24:36  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$1,960.2 ~ $1,999.5  止損：$1,910.9
+11:24:37  INFO    [美] AMD          AMD          $    490.43  +7.14% 多空分歧
+11:24:37  INFO             買入點：— 目前無買入信號  進場區：$368.5 ~ $376.0  止損：$359.3
+11:24:39  INFO    [美] TSM          台積電ADR       $    376.05  +1.47% 多空分歧
+11:24:39  INFO             買入點：— 目前無買入信號  進場區：$316.9 ~ $323.3  止損：$308.9
+11:24:40  INFO    [台] 2317.TW      鴻海           $    223.00  -2.19% 偏空
+11:24:40  INFO             買入點：🎯🎯 兩條件滿足 — 觀察買入點  進場區：$201.2 ~ $205.3  止損：$197.9
+11:24:41  INFO    [台] 2530.TW      華建           $     18.55  +0.82% 多空分歧
+11:24:41  INFO             買入點：— 目前無買入信號  進場區：$16.7 ~ $17.0  止損：$16.2
+11:24:42  INFO    [美] MU           美光           $    761.10  +5.78% 多空分歧
+11:24:42  INFO             買入點：— 目前無買入信號  進場區：$545.4 ~ $556.4  止損：$531.7
+11:24:43  INFO    [美] LRCX         科林研發         $    210.94  +5.94% 多空分歧
+11:24:43  INFO             買入點：— 目前無買入信號  進場區：$170.4 ~ $173.8  止損：$166.1
+11:24:44  INFO    [台] 00631L.TW    元大台灣50正2     $     27.38  -5.65% 多空分歧
+11:24:44  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$20.9 ~ $21.3  止損：$20.4
+11:24:45  INFO    [台] 00910.TW     第一金太空衛星      $     49.96  -2.23% 多空分歧
+11:24:45  INFO             買入點：— 目前無買入信號  進場區：$42.0 ~ $42.9  止損：$41.9
+11:24:46  INFO    [台] 2308.TW      台達電          $  1,200.00  -2.83% 多空分歧
+11:24:46  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$859.7 ~ $877.0  止損：$838.1
+11:24:46  INFO    ⏰ 11:xx 外資 16:30 後更新
+11:24:46  INFO    ✅ 股票 20 筆
+11:24:46  INFO  
+③ 🌟  生活熱門趨勢
+11:24:46  INFO    📊 Google Trends 台灣（生活/食衣住行）...
+11:24:47  WARNING    [食品飲料] The request failed: Google returned a response with code 429
+11:24:50  WARNING    [服飾美妝] The request failed: Google returned a response with code 429
+11:24:54  WARNING    [居家生活] The request failed: Google returned a response with code 429
+11:24:57  WARNING    [娛樂3C] The request failed: Google returned a response with code 429
+11:25:00  WARNING    [健康運動] The request failed: Google returned a response with code 429
+11:25:04  WARNING    [旅遊交通] The request failed: Google returned a response with code 429
+11:25:07  INFO    💬 Dcard 熱門...
+11:25:07  WARNING      ⚠️  www.dcard.tw → 403 Client Error: Forbidden for url: https://www.dcard.tw/f/trending
+11:25:07  INFO    📋 PTT 熱門...
+11:25:07  INFO    [PTT/Gossiping] [12] [新聞] 快訊／南鯤鯓插金爐詭亡...男子身分查到
+11:25:07  INFO    [PTT/Gossiping] [1] Re: [新聞] 林13.7萬？謝國樑小內閣改組　白營24歲落
+11:25:07  INFO    [PTT/Gossiping] [5] Re: [問卦] 5萬沒有就算了，2萬也沒了嗎？
+11:25:07  INFO    [PTT/Gossiping] [1] Re: [問卦] X熱議：中國人不去日本消費你們撐的下去?
+11:25:07  INFO    [PTT/Gossiping] [7] [問卦] 華視這節目表算不算承認自己都在拍廢物
+11:25:08  INFO    [PTT/Stock] [22] Re: [新聞] 川普：共和黨可放手調查黃仁勳 不排除改
+11:25:08  INFO    [PTT/Stock] [2] [情報] 2026/12/04 注意處置股清單
+11:25:08  INFO    [PTT/Stock] [19] [新聞] 散戶抄底信心爆棚 專家憂是牛市末期警訊
+11:25:08  INFO    [PTT/Stock] [73] [新聞] 輝達：立即暫停全球所有伺服器出貨！
+11:25:08  INFO    [PTT/beauty] [42] [正妹] email楊伊湄 隆乳術後一個月
+11:25:08  INFO    [PTT/beauty] [11] [正妹] 韓國美食、內衣產品介紹部落客
+11:25:08  INFO    [PTT/beauty] [3] [正妹] 爬山運動身體好
+11:25:08  INFO    [PTT/beauty] [5] [正妹] 運動風格
+11:25:08  INFO    [PTT/beauty] [1] [正妹] 大
+11:25:09  INFO    [PTT/movie] [8] [新聞]迪士尼前CEO批《復1》鋼鐵人「笑話台詞」
+11:25:09  INFO    [PTT/movie] [20] [新聞]殭屍道長回來了！林正英AI「復活」主演新片
+11:25:09  INFO    [PTT/movie] [1] [好雷] 記得我，意外總是來得這麼突然
+11:25:09  INFO    [PTT/movie] [8] [新聞] 陳世軒拒演《少女時代》才被王大陸拿下
+11:25:09  INFO    [PTT/movie] [3] [討論]柯南第30集《名偵探柯南：夏洛克》預告！
+11:25:10  INFO    [PTT/food] [1] [食記] 上海 新榮記(南京西路)
+11:25:10  INFO    [PTT/food] [6] [食記] 新北 富國原汁牛肉麵　內用飲料免費
+11:25:10  INFO    [PTT/food] [] [食記] 馬來西亞吉隆坡—Nasi Kukus Rimba｜穿梭在現代商場裡的古早
+11:25:10  INFO    [PTT/food] [] [食記] 桃園市桃園區。良肆良拾自家烘焙
+11:25:10  INFO    📺 YouTube 台灣熱門...
+11:25:11  INFO    🎵 TikTok...
+11:25:15  INFO    [TikTok] #1 Short videos overtake social media as top media format in Ta
+11:25:15  INFO    [TikTok] #2 Beyond Pop-Culture: Towards Integrating Taiwanese Into Daily
+11:25:15  INFO    [TikTok] #3 Seeing is not believing (part II) - AI videos spread during 
+11:25:15  INFO    [TikTok] #4 Threads在紅什麼，台灣人超瘋「脆」引起祖克柏關注？
+11:25:15  INFO    🛍️  Shopee 台灣熱銷...
+11:25:18  WARNING    Shopee [食品飲料]: 'NoneType' object is not subscriptable
+11:25:19  INFO    💬 Reddit 熱賣（本週）...
+11:25:19  INFO    ✅ 生活趨勢完成
+11:25:19  INFO  
+④ 📰  消息面
+11:25:19  INFO    [🇹🇼 台灣] 普發2萬特別條例卓榮泰：會做出不副署決定| 政治
+11:25:19  INFO    [🇹🇼 台灣] 秦慧珠坦言落選後沒接到市長電話 蔣萬安今親自拜訪聊1小時
+11:25:19  INFO    [🇹🇼 台灣] 廢除非核公投過關 卓榮泰：核二核三再啟用與SMR納選項
+11:25:19  INFO    [🇹🇼 台灣] 雲林縣長選舉遺失2名冊地院赴斗六公所存票處尋獲| 社會
+11:25:19  INFO    [🇹🇼 台灣] 南鯤鯓金爐男屍超驚悚！25年前安平廟宇也曾見女焦屍 死者生前邊拜邊哭
+11:25:19  INFO    [🇹🇼 台灣] AI Labs揭「藍色天空」傳播手法 9成貼文在選前3日爆發
+11:25:20  INFO    [🇯🇵 日本] 小池都知事「ホームドアの設置の前に、犯罪である」「この人はどこにいても人を殺める人なんだ」 駅ホーム転落死めぐり指摘、整備加速への課題も（ABEMA TIMES）
+11:25:20  INFO    [🇯🇵 日本] 神奈川・横須賀市の上地克明市長が辞職表明…本会議中に途中退席し入院、退院後は自宅で療養
+11:25:21  INFO    [🇯🇵 日本] 高市総理の“メイク代”に「大差あるのか」「費用対効果も含めて違和感」民主改革の会・小川代表
+11:25:21  INFO    [🇯🇵 日本] 【速報】「煙が上がっている」住宅火災 付近の建物に延焼中、消火活動続く 近くには世界遺産の古墳や保育園もある住宅街 けが人や逃げ遅れ確認中 大阪・藤井寺市
+11:25:22  INFO    [🇯🇵 日本] ロシア核研究施設で火災 5人死亡
+11:25:22  INFO    [🇯🇵 日本] 国民民主、浅野哲副代表処分へ 衆院議員会館での政治資金パーティー問題 野党に飛び火
+11:25:23  INFO    [🇰🇷 韓國] [속보] 전국 법원장들 "재판 독립 침해하는 부당한 탄핵에 단호히 반대"
+11:25:24  INFO    [🇰🇷 韓國] 윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”
+11:25:24  INFO    [🇰🇷 韓國] 野 “스펙냥이 한준호…IQ-멘사 거짓말 탐지기 도입해야”
+11:25:24  INFO    [🇰🇷 韓國] 내란특수본 방문한 이 대통령 “누구도 다시는 내란 꿈꿀 수 없도록 철저히 수사하라”
+11:25:25  INFO    [🇰🇷 韓國] 운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인
+11:25:25  INFO    [🇰🇷 韓國] “국민주권의 날 그거 참 잘 만들었다” 윤석열의 황당 궤변
+11:25:26  INFO    [🇺🇸 美國] Five staff at Russian nuclear arms research facility killed in unspecified incident
+11:25:26  INFO    [🇺🇸 美國] Canadian streamer detained by ICE days after ‘little ride down’ L.A. River during storm
+11:25:26  INFO    [🇺🇸 美國] Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses
+11:25:26  INFO    [🇺🇸 美國] Senate panel authorizes Lutnick subpoena if he skips hearing
+11:25:26  INFO    [🇺🇸 美國] Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory
+11:25:26  INFO    [🇺🇸 美國] Judge pauses Washington state ban on transgender sports
+11:25:28  WARNING      ⚠️  apnews.com → 403 Client Error: Forbidden for url: https://apnews.com/business
+11:25:41  INFO  
+🖥️  產生 HTML 報告...
+11:25:41  INFO  
+✅  HTML：報告_20261204_1125.html
+11:25:41  INFO  ✅  CSV：機會分析_20261204_1125.csv
+11:25:41  INFO  📝  Log：logs/scan_20261204_112421.log
