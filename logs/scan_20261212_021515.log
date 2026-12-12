@@ -1,0 +1,133 @@
+02:15:15  INFO  ======================================================================
+02:15:15  INFO  🔥  每日機會分析系統 v10
+02:15:15  INFO  📅  2026-12-12 02:15
+02:15:15  INFO  ======================================================================
+02:15:15  INFO  
+① 🌕  CRYPTO
+02:15:16  ERROR    BTC-USD: float() argument must be a string or a real number, not 'Series'
+02:15:17  ERROR    ETH-USD: float() argument must be a string or a real number, not 'Series'
+02:15:17  ERROR    SOL-USD: float() argument must be a string or a real number, not 'Series'
+02:15:18  ERROR    BNB-USD: float() argument must be a string or a real number, not 'Series'
+02:15:18  ERROR    XRP-USD: float() argument must be a string or a real number, not 'Series'
+02:15:19  INFO    ✅ Crypto 0 筆
+02:15:19  INFO  
+② 📈  股票
+02:15:19  INFO    [台] 3293.TWO     鈊象電子         $    785.00  -4.03% 偏多
+02:15:19  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$736.3 ~ $751.1  止損：$717.8
+02:15:20  INFO    [台] 00909.TW     國泰智能電動車ETF   $       nan   +nan% 三線空頭
+02:15:20  INFO             買入點：— 目前無買入信號  進場區：$28.0 ~ $28.6  止損：$27.3
+02:15:21  INFO    [台] 0056.TW      元大高股息        $       nan   +nan% 三線空頭
+02:15:21  INFO             買入點：— 目前無買入信號  進場區：$43.7 ~ $44.6  止損：$42.6
+02:15:22  INFO    [台] 6111.TWO     6111擎亞       $     30.00  -2.60% 多空分歧
+02:15:22  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$26.2 ~ $26.7  止損：$25.5
+02:15:23  INFO    [台] 00878.TW     國泰永續高股息      $       nan   +nan% 三線空頭
+02:15:23  INFO             買入點：— 目前無買入信號  進場區：$27.4 ~ $27.9  止損：$26.7
+02:15:24  INFO    [台] 3017.TW      奇鋐           $  2,285.00  -9.86% 多空分歧
+02:15:24  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$1,995.0 ~ $2,035.1  止損：$1,944.8
+02:15:25  INFO    [台] 00713.TW     元大高息低波       $       nan   +nan% 多空分歧
+02:15:25  INFO             買入點：— 目前無買入信號  進場區：$57.2 ~ $58.4  止損：$55.8
+02:15:26  INFO    [台] 00919.TW     群益台灣精選高息     $       nan   +nan% 三線空頭
+02:15:26  INFO             買入點：— 目前無買入信號  進場區：$26.3 ~ $26.8  止損：$25.7
+02:15:27  INFO    [美] NVDA         NVIDIA       $       nan   +nan% 三線空頭
+02:15:27  INFO             買入點：— 目前無買入信號  進場區：$123.7 ~ $126.2  止損：$120.6
+02:15:28  INFO    [美] GEV          GE Vernova   $       nan   +nan% 三線空頭
+02:15:28  INFO             買入點：— 目前無買入信號  進場區：$668.4 ~ $681.9  止損：$651.6
+02:15:29  INFO    [台] 2330.TW      台積電          $  2,010.00  -4.74% 偏空
+02:15:29  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$1,953.7 ~ $1,992.9  止損：$1,904.6
+02:15:30  INFO    [美] AMD          AMD          $       nan   +nan% 三線空頭
+02:15:30  INFO             買入點：— 目前無買入信號  進場區：$368.5 ~ $376.0  止損：$359.3
+02:15:30  INFO    [美] TSM          台積電ADR       $       nan   +nan% 三線空頭
+02:15:30  INFO             買入點：— 目前無買入信號  進場區：$315.9 ~ $322.3  止損：$308.0
+02:15:31  INFO    [台] 2317.TW      鴻海           $    206.00  -3.29% 三線空頭
+02:15:31  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$202.8 ~ $206.8  止損：$197.9
+02:15:32  INFO    [台] 2530.TW      華建           $     17.90  -4.53% 多空分歧
+02:15:32  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$16.7 ~ $17.0  止損：$16.2
+02:15:33  INFO    [美] MU           美光           $       nan   +nan% 多空分歧
+02:15:33  INFO             買入點：— 目前無買入信號  進場區：$545.4 ~ $556.4  止損：$531.7
+02:15:34  INFO    [美] LRCX         科林研發         $       nan   +nan% 三線空頭
+02:15:34  INFO             買入點：— 目前無買入信號  進場區：$170.4 ~ $173.8  止損：$166.1
+02:15:35  INFO    [台] 00631L.TW    元大台灣50正2     $       nan   +nan% 三線空頭
+02:15:35  INFO             買入點：— 目前無買入信號  進場區：$20.9 ~ $21.3  止損：$20.4
+02:15:36  INFO    [台] 00910.TW     第一金太空衛星      $       nan   +nan% 多空分歧
+02:15:36  INFO             買入點：— 目前無買入信號  進場區：$43.0 ~ $43.8  止損：$41.9
+02:15:37  INFO    [台] 2308.TW      台達電          $    955.00  -8.61% 多空分歧
+02:15:37  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$859.7 ~ $877.0  止損：$838.1
+02:15:37  INFO    ⏰ 2:xx 外資 16:30 後更新
+02:15:37  INFO    ✅ 股票 20 筆
+02:15:37  INFO  
+③ 🌟  生活熱門趨勢
+02:15:37  INFO    📊 Google Trends 台灣（生活/食衣住行）...
+02:15:38  INFO    [食品飲料] 熱度:9 動能:-20% 最熱關鍵字：美食 ❄️
+02:15:40  INFO    [服飾美妝] 熱度:29 動能:+4% 最熱關鍵字：穿搭 🔥
+02:15:43  INFO    [居家生活] 熱度:21 動能:-25% 最熱關鍵字：家具 ❄️
+02:15:45  INFO    [娛樂3C] 熱度:31 動能:-14% 最熱關鍵字：手機 ❄️
+02:15:48  INFO    [健康運動] 熱度:29 動能:-17% 最熱關鍵字：健身 ❄️
+02:15:50  INFO    [旅遊交通] 熱度:22 動能:-34% 最熱關鍵字：機票 ❄️
+02:15:52  INFO    💬 Dcard 熱門...
+02:15:52  WARNING      ⚠️  www.dcard.tw → 403 Client Error: Forbidden for url: https://www.dcard.tw/f/trending
+02:15:52  INFO    📋 PTT 熱門...
+02:15:52  INFO    [PTT/Gossiping] [8] [問卦] 真的有人喜歡被教召嗎？
+02:15:52  INFO    [PTT/Gossiping] [] [問卦] DEI和AI誰先毀滅人類？
+02:15:52  INFO    [PTT/Gossiping] [14] [新聞] 出席名單曝！賴清德明「圓山宴請19選將」
+02:15:52  INFO    [PTT/Gossiping] [4] [問卦] 我們的藍調時光是不是勸世劇??
+02:15:52  INFO    [PTT/Gossiping] [1] [問卦] 打仗時如果本陣出現背骨仔怎麼辦
+02:15:53  INFO    [PTT/Stock] [29] [新聞] OpenAI 11月對主要客戶銷售額大幅下降，4
+02:15:53  INFO    [PTT/Stock] [13] [情報] 世界主要股市年漲幅排行12/11
+02:15:53  INFO    [PTT/Stock] [] [公告] 股票板板規 v4.9
+02:15:53  INFO    [PTT/Stock] [28] [公告] 交易工具異常回報區
+02:15:53  INFO    [PTT/Stock] [23] [公告] 板主徵選
+02:15:54  INFO    [PTT/beauty] [1] [正妹] 熊醬
+02:15:54  INFO    [PTT/beauty] [12] [正妹] 韓國 聖誕裝
+02:15:54  INFO    [PTT/beauty] [9] [正妹] 江琪琪
+02:15:54  INFO    [PTT/beauty] [3] [正妹] 菜菜
+02:15:54  INFO    [PTT/movie] [1] [新聞]李安的「李小龍」傳記片明年夏天開拍！今
+02:15:54  INFO    [PTT/movie] [13] [新聞]《復仇者5》導演籲勿劇透！讓他人能完整體
+02:15:54  INFO    [PTT/movie] [3] [好雷] 袒裎相見 - 這就是劇情片
+02:15:54  INFO    [PTT/movie] [4] [參選] ceruleen
+02:15:55  INFO    [PTT/food] [] [徵人] 12/7（一）12:30 阪前鐵板燒 安和
+02:15:55  INFO    [PTT/food] [] [食記] 台北 Hërs biströ 松菸旁餐酒館餐廳
+02:15:55  INFO    [PTT/food] [] [食記] 彰化溪湖 滴答咖啡~溪湖鎮上老宅咖啡店
+02:15:55  INFO    [PTT/food] [] [食記] 桃園市龜山區。阿枝與他的小夥伴＊小枝
+02:15:55  INFO    [PTT/food] [] [食記] 達拉斯沃斯堡機場DFW Plaza Premium First Lounge環亞貴賓室
+02:15:56  INFO    📺 YouTube 台灣熱門...
+02:15:56  INFO    🎵 TikTok...
+02:16:03  INFO    [TikTok] #1 Short videos overtake social media as top media format in Ta
+02:16:03  INFO    [TikTok] #2 Beyond Pop-Culture: Towards Integrating Taiwanese Into Daily
+02:16:03  INFO    [TikTok] #3 Threads在紅什麼，台灣人超瘋「脆」引起祖克柏關注？
+02:16:03  INFO    [TikTok] #4 Seeing is not believing (part II) - AI videos spread during 
+02:16:03  INFO    🛍️  Shopee 台灣熱銷...
+02:16:07  INFO    💬 Reddit 熱賣（本週）...
+02:16:07  INFO    ✅ 生活趨勢完成
+02:16:07  INFO  
+④ 📰  消息面
+02:16:08  INFO    [🇹🇼 台灣] 花蓮縣長選舉重新計票作業完成張峻陣營將提選舉無效訴訟| 政治
+02:16:08  INFO    [🇹🇼 台灣] 今3地區炸雨！下週「3波東北季風」接力報到 首波冷氣團再等等
+02:16:08  INFO    [🇹🇼 台灣] 雲林縣長選舉傳廢票8千多張 選民：投票日見票汙損 懷疑有問題
+02:16:08  INFO    [🇹🇼 台灣] 美清真寺遭槍擊至少1死1傷！19歲槍手穿納粹符號防彈衣遭擊斃
+02:16:08  INFO    [🇹🇼 台灣] 特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉
+02:16:08  INFO    [🇹🇼 台灣] 廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？
+02:16:09  INFO    [🇯🇵 日本] 政治優先の防衛費増額 対米配慮
+02:16:09  INFO    [🇯🇵 日本] 退陣ネタニヤフ氏、政治生命の危機 汚職、ガザで責任追及へ―イスラエル：時事ドットコム
+02:16:09  INFO    [🇯🇵 日本] ロシア、年末年始の停戦合意 米大統領表明、捕虜交換も（共同通信）
+02:16:10  INFO    [🇯🇵 日本] 与党の多数派工作不発、消費税減税法案１票差で否決…取り込み図った公明・国民が反対に回る
+02:16:10  INFO    [🇯🇵 日本] 「指導役」が死亡の陸自隊員を脅迫 「家族の居場所知っている」
+02:16:10  INFO    [🇯🇵 日本] 歯科院長射殺 3カ月で不満増幅か
+02:16:11  INFO    [🇰🇷 韓國] 한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류
+02:16:12  INFO    [🇰🇷 韓國] 李 국정 지지율 35%, 정부 출범 이후 최저치
+02:16:12  INFO    [🇰🇷 韓國] 젤렌스키 “성탄·새해 휴전 동의…지속적인 평화 협상 기회”
+02:16:12  INFO    [🇰🇷 韓國] 與의원들의 민낯… 차기 공천 챙기려 사법독립 걷어찼다
+02:16:13  INFO    [🇰🇷 韓國] 국힘 “조정식 의장이 의원들 짓밟고 갔다” 국회의장실 “거짓말”
+02:16:13  INFO    [🇰🇷 韓國] 미 무역대표 "한국, 중국산 부품 세탁…미국에 해 끼쳐"
+02:16:14  INFO    [🇺🇸 美國] Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say
+02:16:14  INFO    [🇺🇸 美國] Senate inches closer on vote to avoid an end-of-day government shutdown
+02:16:14  INFO    [🇺🇸 美國] Appeals court sides with Sen. Mark Kelly in legal battle with Pentagon over move to downgrade rank, pay
+02:16:14  INFO    [🇺🇸 美國] Supreme Court Will Review Trump’s U.S. Attorney Appointments
+02:16:14  INFO    [🇺🇸 美國] Car bomb kills three senior military officers in Kyiv
+02:16:14  INFO    [🇺🇸 美國] What Was the Cause of Death for Punch, the Beloved Viral Monkey?
+02:16:16  WARNING      ⚠️  apnews.com → 403 Client Error: Forbidden for url: https://apnews.com/business
+02:16:27  INFO  
+🖥️  產生 HTML 報告...
+02:16:27  INFO  
+✅  HTML：報告_20261212_0216.html
+02:16:27  INFO  ✅  CSV：機會分析_20261212_0216.csv
+02:16:27  INFO  📝  Log：logs/scan_20261212_021515.log
