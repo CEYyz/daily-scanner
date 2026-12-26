@@ -1,0 +1,134 @@
+20:14:34  INFO  ======================================================================
+20:14:34  INFO  🔥  每日機會分析系統 v10
+20:14:34  INFO  📅  2026-12-26 20:14
+20:14:34  INFO  ======================================================================
+20:14:34  INFO  
+① 🌕  CRYPTO
+20:14:35  ERROR    BTC-USD: float() argument must be a string or a real number, not 'Series'
+20:14:36  ERROR    ETH-USD: float() argument must be a string or a real number, not 'Series'
+20:14:37  ERROR    SOL-USD: float() argument must be a string or a real number, not 'Series'
+20:14:38  ERROR    BNB-USD: float() argument must be a string or a real number, not 'Series'
+20:14:39  ERROR    XRP-USD: float() argument must be a string or a real number, not 'Series'
+20:14:39  INFO    ✅ Crypto 0 筆
+20:14:39  INFO  
+② 📈  股票
+20:14:40  INFO    [台] 3293.TWO     鈊象電子         $    803.00  -1.11% 多空分歧
+20:14:40  INFO             買入點：🎯🎯 兩條件滿足 — 觀察買入點  進場區：$763.2 ~ $778.5  止損：$744.0
+20:14:41  INFO    [台] 00909.TW     國泰智能電動車ETF   $     29.37  +2.26% 多空分歧
+20:14:41  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$25.9 ~ $26.4  止損：$25.2
+20:14:42  INFO    [台] 0056.TW      元大高股息        $     44.76  +0.99% 偏空
+20:14:42  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$41.2 ~ $42.1  止損：$40.2
+20:14:44  INFO    [台] 6111.TWO     6111擎亞       $     30.50  +2.87% 偏空
+20:14:44  INFO             買入點：— 目前無買入信號  進場區：$27.5 ~ $28.0  止損：$26.8
+20:14:45  INFO    [台] 00878.TW     國泰永續高股息      $     27.71  +0.95% 多空分歧
+20:14:45  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$25.8 ~ $26.3  止損：$25.1
+20:14:46  INFO    [台] 3017.TW      奇鋐           $  2,325.00  +9.93% 三線空頭
+20:14:46  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$2,012.5 ~ $2,053.0  止損：$1,978.8
+20:14:47  INFO    [台] 00713.TW     元大高息低波       $     57.80  +0.52% 多空分歧
+20:14:47  INFO             買入點：— 目前無買入信號  進場區：$56.0 ~ $57.1  止損：$54.6
+20:14:48  INFO    [台] 00919.TW     群益台灣精選高息     $     26.16  +1.12% 多空分歧
+20:14:48  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$23.5 ~ $24.0  止損：$22.9
+20:14:49  INFO    [美] NVDA         NVIDIA       $    141.83  +0.72% 三線空頭
+20:14:49  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$115.1 ~ $117.4  止損：$114.7
+20:14:50  INFO    [美] GEV          GE Vernova   $    813.74  -0.13% 多空分歧
+20:14:50  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$668.0 ~ $681.4  止損：$661.3
+20:14:52  INFO    [台] 2330.TW      台積電          $  2,120.00  +2.66% 三線空頭
+20:14:52  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$1,941.9 ~ $1,980.9  止損：$1,901.2
+20:14:53  INFO    [美] AMD          AMD          $    481.10  -1.34% 多空分歧
+20:14:53  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$382.1 ~ $389.7  止損：$386.6
+20:14:54  INFO    [美] TSM          台積電ADR       $    348.11  -0.50% 多空分歧
+20:14:54  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$312.2 ~ $318.5  止損：$307.8
+20:14:55  INFO    [台] 2317.TW      鴻海           $    225.00  +2.51% 多空分歧
+20:14:55  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$200.0 ~ $204.0  止損：$195.0
+20:14:56  INFO    [台] 2530.TW      華建           $     17.45  -0.85% 多空分歧
+20:14:56  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$16.5 ~ $16.8  止損：$16.1
+20:14:58  INFO    [美] MU           美光           $    760.19  -1.41% 多空分歧
+20:14:58  INFO             買入點：— 目前無買入信號  進場區：$604.2 ~ $616.4  止損：$589.1
+20:14:59  INFO    [美] LRCX         科林研發         $    179.05  -1.23% 三線空頭
+20:14:59  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$167.4 ~ $170.8  止損：$166.1
+20:15:00  INFO    [台] 00631L.TW    元大台灣50正2     $     23.46  +5.20% 多空分歧
+20:15:00  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$19.8 ~ $20.2  止損：$19.3
+20:15:01  INFO    [台] 00910.TW     第一金太空衛星      $     51.50  +0.29% 多空分歧
+20:15:01  INFO             買入點：— 目前無買入信號  進場區：$45.3 ~ $46.2  止損：$44.2
+20:15:02  INFO    [台] 2308.TW      台達電          $  1,035.00  +4.55% 三線空頭
+20:15:02  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$865.6 ~ $883.0  止損：$843.9
+20:15:05  INFO    ✅ 股票 20 筆
+20:15:05  INFO  
+③ 🌟  生活熱門趨勢
+20:15:05  INFO    📊 Google Trends 台灣（生活/食衣住行）...
+20:15:06  INFO    [食品飲料] 熱度:9 動能:-30% 最熱關鍵字：美食 ❄️
+20:15:09  INFO    [服飾美妝] 熱度:25 動能:+4% 最熱關鍵字：穿搭 🔥
+20:15:11  INFO    [居家生活] 熱度:19 動能:-9% 最熱關鍵字：家具 ❄️
+20:15:14  INFO    [娛樂3C] 熱度:39 動能:+20% 最熱關鍵字：遊戲 🔥🔥🔥
+20:15:17  INFO    [健康運動] 熱度:27 動能:-23% 最熱關鍵字：健身 ❄️
+20:15:19  INFO    [旅遊交通] 熱度:37 動能:+6% 最熱關鍵字：機票 🔥🔥
+20:15:21  INFO    💬 Dcard 熱門...
+20:15:21  WARNING      ⚠️  www.dcard.tw → 403 Client Error: Forbidden for url: https://www.dcard.tw/f/trending
+20:15:21  INFO    📋 PTT 熱門...
+20:15:22  INFO    [PTT/Gossiping] [1] [問卦] 早期AI生不出正常的中文字 就像夢裡那樣?
+20:15:22  INFO    [PTT/Gossiping] [] [新聞] 中封殺耶誕節、強化洗腦教育　防群眾抗議
+20:15:22  INFO    [PTT/Gossiping] [] [新聞] 陳奕迅重錄專輯「不想放手」 不滿意表現
+20:15:22  INFO    [PTT/Gossiping] [1] Re: [問卦] Yoasobi的主唱被灌過泡芙嗎
+20:15:22  INFO    [PTT/Gossiping] [2] Re: [問卦] 歐洲沒跟上AI是不是這輩子就這樣了？
+20:15:23  INFO    [PTT/Stock] [3] Re: [新聞] 女股神加碼護國神山! 高盛喊目標價3500元
+20:15:23  INFO    [PTT/Stock] [] [公告] 股票板板規 v4.9
+20:15:23  INFO    [PTT/Stock] [41] [公告] 交易工具異常回報區
+20:15:23  INFO    [PTT/Stock] [26] [公告] 板主徵選
+20:15:23  INFO    [PTT/Stock] [爆] [閒聊] 2026/12/24 盤後閒聊
+20:15:23  INFO    [PTT/beauty] [5] [正妹] 澳洲妹 健康優美
+20:15:23  INFO    [PTT/beauty] [1] [正妹] 有點像彩月七緒
+20:15:23  INFO    [PTT/beauty] [1] [正妹] Cosplay 2983 中國 泳裝
+20:15:23  INFO    [PTT/beauty] [13] [正妹] 白白肉肉
+20:15:23  INFO    [PTT/beauty] [42] [正妹] 安芝儇 聖誕節
+20:15:24  INFO    [PTT/movie] [] [討論] 美國隊長:宇宙毀滅怎不找找自己問題
+20:15:24  INFO    [PTT/movie] [] [討論] 今年電影票房沒啥復甦吧?
+20:15:24  INFO    [PTT/movie] [] [好雷] 泡泡糖女孩
+20:15:24  INFO    [PTT/movie] [8] [新聞] 好萊塢女星遭批「太少與女導演合作」！
+20:15:24  INFO    [PTT/movie] [] [好雷] 《完美家庭風暴》-這金棕櫚是撿到的吧
+20:15:25  INFO    [PTT/food] [] [食記] 台北大同 青沐初食~青沐體系定食料理
+20:15:25  INFO    [PTT/food] [] [食記] 台北市北投區。光明路_炸蛋蔥油餅
+20:15:25  INFO    [PTT/food] [1] [食記] 台北 馮校長老火鍋：原汁原味
+20:15:25  INFO    [PTT/food] [] [食記] 台北 五連莊
+20:15:25  INFO    [PTT/food] [] [公告] Food板 板規 V3.9
+20:15:25  INFO    📺 YouTube 台灣熱門...
+20:15:26  INFO    🎵 TikTok...
+20:15:30  INFO    [TikTok] #1 Short videos overtake social media as top media format in Ta
+20:15:30  INFO    [TikTok] #2 Beyond Pop-Culture: Towards Integrating Taiwanese Into Daily
+20:15:30  INFO    [TikTok] #3 Threads在紅什麼，台灣人超瘋「脆」引起祖克柏關注？
+20:15:30  INFO    [TikTok] #4 Seeing is not believing (part II) - AI videos spread during 
+20:15:30  INFO    🛍️  Shopee 台灣熱銷...
+20:15:34  INFO    💬 Reddit 熱賣（本週）...
+20:15:34  INFO    ✅ 生活趨勢完成
+20:15:34  INFO  
+④ 📰  消息面
+20:15:34  INFO    [🇹🇼 台灣] 台鐵新自強號台南柳營站出軌暫單線雙向行車| 生活
+20:15:34  INFO    [🇹🇼 台灣] 彰化議長選舉投藍…白營張雪如遭開除民眾黨籍 喊話「無悔跑票」
+20:15:34  INFO    [🇹🇼 台灣] 陽明山今晚有望降雪！北市警祭3階段交管　「沒掛雪鏈不能走」
+20:15:34  INFO    [🇹🇼 台灣] 俄烏耶誕停火結束逾1小時 俄羅斯發射飛彈攻擊基輔
+20:15:34  INFO    [🇹🇼 台灣] 天氣／鄭明典示警！斷崖式降溫「最冷還沒到」 恐怖溫差曝光
+20:15:34  INFO    [🇹🇼 台灣] 殺警案二審逃死引爆怒火！新科議員段體佩、打赤膊爬地抗議：人神共憤
+20:15:36  INFO    [🇯🇵 日本] 【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ
+20:15:36  INFO    [🇯🇵 日本] 自民道県連 パーティー開催大幅増
+20:15:38  INFO    [🇯🇵 日本] 「クリスマス停戦」終了１時間後、キーウにミサイル攻撃…険しい和平実現の道のり
+20:15:38  INFO    [🇯🇵 日本] 【 大雪情報 】27日午後6時までの24時間に北陸で最大80センチ 東海・近畿・中国で60センチ 関東南部の平地でも1センチの予想【大みそかまでの大雪と雨のシミュレーション・26日午後9時更新】
+20:15:39  INFO    [🇯🇵 日本] 意識不明で搬送の3歳男児が死亡 側溝内で発見、幼稚園の雪遊び活動中か 新潟県湯沢町
+20:15:39  INFO    [🇯🇵 日本] 金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】（TBS NEWS DIG Powered by JNN）
+20:15:41  INFO    [🇰🇷 韓國] 이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”
+20:15:42  INFO    [🇰🇷 韓國] 최강 한파도 못 막은 청춘의 분노... 동국대생들 ‘曺탄핵 규탄’ 결의
+20:15:43  INFO    [🇰🇷 韓國] 조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”
+20:15:43  INFO    [🇰🇷 韓國] 러시아, 성탄절 휴전 종료 직후 우크라이나 공습 재개
+20:15:43  INFO    [🇰🇷 韓國] 이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”
+20:15:44  INFO    [🇰🇷 韓國] “꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공]
+20:15:45  INFO    [🇺🇸 美國] US lawmakers increasingly warn Trump against taking military action in Cuba
+20:15:45  INFO    [🇺🇸 美國] Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends
+20:15:45  INFO    [🇺🇸 美國] Iraq authorities vow to respond ‘with iron fist’ after pro-Iran group threatens US embassy
+20:15:45  INFO    [🇺🇸 美國] Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers
+20:15:45  INFO    [🇺🇸 美國] Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’
+20:15:45  INFO    [🇺🇸 美國] Nor’easter threatens post-Christmas travel as 62 million face flood alerts
+20:15:47  WARNING      ⚠️  apnews.com → 403 Client Error: Forbidden for url: https://apnews.com/business
+20:15:59  INFO  
+🖥️  產生 HTML 報告...
+20:15:59  INFO  
+✅  HTML：報告_20261226_2015.html
+20:15:59  INFO  ✅  CSV：機會分析_20261226_2015.csv
+20:15:59  INFO  📝  Log：logs/scan_20261226_201434.log
