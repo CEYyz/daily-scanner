@@ -1,0 +1,112 @@
+00:42:06  INFO  ======================================================================
+00:42:06  INFO  🔥  每日機會分析系統 v10
+00:42:06  INFO  📅  2026-12-29 00:42
+00:42:06  INFO  ======================================================================
+00:42:06  INFO  
+① 🌕  CRYPTO
+00:42:07  ERROR    BTC-USD: float() argument must be a string or a real number, not 'Series'
+00:42:07  ERROR    ETH-USD: float() argument must be a string or a real number, not 'Series'
+00:42:08  ERROR    SOL-USD: float() argument must be a string or a real number, not 'Series'
+00:42:08  ERROR    BNB-USD: float() argument must be a string or a real number, not 'Series'
+00:42:09  ERROR    XRP-USD: float() argument must be a string or a real number, not 'Series'
+00:42:09  INFO    ✅ Crypto 0 筆
+00:42:09  INFO  
+② 📈  股票
+00:42:10  INFO    [台] 3293.TWO     鈊象電子         $    795.00  -1.00% 多空分歧
+00:42:10  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$765.2 ~ $780.5  止損：$745.9
+00:42:11  INFO    [台] 00909.TW     國泰智能電動車ETF   $     29.41  +0.14% 偏空
+00:42:11  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$25.9 ~ $26.4  止損：$25.2
+00:42:12  INFO    [台] 0056.TW      元大高股息        $     44.56  -0.45% 三線空頭
+00:42:12  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$41.2 ~ $42.1  止損：$40.2
+00:42:13  INFO    [台] 6111.TWO     6111擎亞       $     29.20  -4.26% 偏空
+00:42:13  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$27.5 ~ $28.0  止損：$26.8
+00:42:14  INFO    [台] 00878.TW     國泰永續高股息      $     27.62  -0.32% 三線空頭
+00:42:14  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$25.8 ~ $26.3  止損：$25.1
+00:42:15  INFO    [台] 3017.TW      奇鋐           $  2,435.00  +4.73% 三線空頭
+00:42:15  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$2,003.7 ~ $2,044.0  止損：$1,978.8
+00:42:16  INFO    [台] 00713.TW     元大高息低波       $     57.45  -0.61% 偏空
+00:42:16  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$56.0 ~ $57.1  止損：$54.6
+00:42:17  INFO    [台] 00919.TW     群益台灣精選高息     $     25.97  -0.73% 偏空
+00:42:17  INFO             買入點：🎯🎯 兩條件滿足 — 觀察買入點  進場區：$23.5 ~ $24.0  止損：$22.9
+00:42:18  INFO    [美] NVDA         NVIDIA       $    141.85  +0.01% 多空分歧
+00:42:18  INFO             買入點：— 目前無買入信號  進場區：$115.4 ~ $117.7  止損：$114.7
+00:42:18  INFO    [美] GEV          GE Vernova   $    816.09  +0.29% 多空分歧
+00:42:18  INFO             買入點：— 目前無買入信號  進場區：$671.4 ~ $684.9  止損：$661.3
+00:42:19  INFO    [台] 2330.TW      台積電          $  2,120.00  +0.00% 三線空頭
+00:42:19  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$1,939.5 ~ $1,978.5  止損：$1,901.2
+00:42:20  INFO    [美] AMD          AMD          $    484.13  +0.63% 多空分歧
+00:42:20  INFO             買入點：— 目前無買入信號  進場區：$385.2 ~ $392.9  止損：$390.6
+00:42:21  INFO    [美] TSM          台積電ADR       $    348.03  -0.02% 多空分歧
+00:42:21  INFO             買入點：🎯🎯 兩條件滿足 — 觀察買入點  進場區：$312.0 ~ $318.3  止損：$307.8
+00:42:22  INFO    [台] 2317.TW      鴻海           $    223.00  -0.89% 多空分歧
+00:42:22  INFO             買入點：— 目前無買入信號  進場區：$200.0 ~ $204.0  止損：$195.0
+00:42:23  INFO    [台] 2530.TW      華建           $     17.30  -0.86% 偏空
+00:42:23  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$16.5 ~ $16.8  止損：$16.1
+00:42:24  INFO    [美] MU           美光           $    746.26  -1.83% 多空分歧
+00:42:24  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$650.6 ~ $663.7  止損：$634.3
+00:42:25  INFO    [美] LRCX         科林研發         $    185.93  +3.84% 三線空頭
+00:42:25  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$167.1 ~ $170.4  止損：$166.1
+00:42:26  INFO    [台] 00631L.TW    元大台灣50正2     $     23.16  -1.28% 三線空頭
+00:42:26  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$19.7 ~ $20.1  止損：$19.3
+00:42:27  INFO    [台] 00910.TW     第一金太空衛星      $     50.75  -1.46% 多空分歧
+00:42:27  INFO             買入點：— 目前無買入信號  進場區：$46.4 ~ $47.3  止損：$45.4
+00:42:28  INFO    [台] 2308.TW      台達電          $  1,045.00  +0.97% 三線空頭
+00:42:28  INFO             買入點：🎯 一條件滿足 — 待確認  進場區：$865.6 ~ $883.0  止損：$843.9
+00:42:28  INFO    ⏰ 0:xx 外資 16:30 後更新
+00:42:28  INFO    ✅ 股票 20 筆
+00:42:28  INFO  
+③ 🌟  生活熱門趨勢
+00:42:28  INFO    📊 Google Trends 台灣（生活/食衣住行）...
+00:42:29  INFO    [食品飲料] 熱度:7 動能:-40% 最熱關鍵字：美食 ❄️
+00:42:31  INFO    [服飾美妝] 熱度:21 動能:-14% 最熱關鍵字：穿搭 ❄️
+00:42:33  INFO    [居家生活] 熱度:12 動能:-41% 最熱關鍵字：家具 ❄️
+00:42:36  INFO    [娛樂3C] 熱度:28 動能:-12% 最熱關鍵字：遊戲 ❄️
+00:42:38  INFO    [健康運動] 熱度:38 動能:-4% 最熱關鍵字：健身 ❄️
+00:42:40  INFO    [旅遊交通] 熱度:33 動能:-13% 最熱關鍵字：機票 ❄️
+00:42:42  INFO    💬 Dcard 熱門...
+00:42:42  WARNING      ⚠️  www.dcard.tw → 403 Client Error: Forbidden for url: https://www.dcard.tw/f/trending
+00:42:42  INFO    📋 PTT 熱門...
+00:42:43  INFO    [PTT/Gossiping] [] [問卦] 生病請假被懷疑是不是感覺很差
+00:42:43  INFO    [PTT/Gossiping] [4] [新聞]力暘光電弊案圖利91億一審判決 黃國昌質疑
+00:42:43  INFO    [PTT/Gossiping] [] [問卦] 支持烏克蘭的看到古巴的想法是啥？
+00:42:43  INFO    [PTT/Gossiping] [15] [問卦] 白饅頭都什麼人在吃的？
+00:42:43  INFO    [PTT/Gossiping] [] [問卦] 朕不想上班
+00:42:44  INFO    [PTT/Stock] [爆] [新聞] 古巴外長：與美國斷交　驅逐美外交官離境
+00:42:44  INFO    [PTT/Stock] [17] Re: [標的] 築間  空到下市
+00:42:44  INFO    [PTT/Stock] [39] [新聞] 中國50銀企平安夜遇駭 有業者被盜數百萬
+00:42:44  INFO    [PTT/Stock] [] [心得] 波形1228
+00:42:44  INFO    [PTT/Stock] [1] [情報] 主動ETF/外資共同買賣超排行 (12/28)
+00:42:44  INFO    [PTT/beauty] [2] [正妹] 白木聖菜
+00:42:44  INFO    [PTT/beauty] [10] [正妹] Q罩杯的震撼！星宮すみれ寫真新作
+00:42:44  INFO    [PTT/beauty] [27] [正妹] 林玉書
+00:42:44  INFO    [PTT/beauty] [5] [正妹] 南韓人妻實況主白以路 大雪天路邊跳舞
+00:42:44  INFO    [PTT/beauty] [] [公告] 不願上表特 ＆ 優文推薦 ＆ 檢舉建議專區
+00:42:45  INFO    [PTT/movie] [33] [討論] 復仇者聯盟6大家期待有哪個角色可以出現
+00:42:45  INFO    [PTT/movie] [23] [情報] 鄭有傑、莫子儀《南榕》2027/04/02上映
+00:42:45  INFO    [PTT/movie] [15] [新聞] 《冰與火之歌》基特哈靈頓認為第七代007
+00:42:45  INFO    [PTT/movie] [3] [情報] 《催眠麥克風》票房衝破五千萬 明年繼續
+00:42:45  INFO    [PTT/movie] [33] [討論] 沙丘3 千黛亞的謎之舞？？
+00:42:46  INFO    [PTT/food] [] [食記] 台北大同 青沐初食~青沐體系定食料理
+00:42:46  INFO    [PTT/food] [] [食記] 台北市北投區。光明路_炸蛋蔥油餅
+00:42:46  INFO    [PTT/food] [3] [食記] 台北 馮校長老火鍋：原汁原味
+00:42:46  INFO    [PTT/food] [] [食記] 台北 五連莊
+00:42:46  INFO    [PTT/food] [] [食記] 台北。小巨蛋站-Will's Teppanyaki無菜單
+00:42:46  INFO    📺 YouTube 台灣熱門...
+00:42:46  INFO    🎵 TikTok...
+00:42:58  WARNING      ⚠️  news.google.com → 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=tiktok+trending+products+taiwan&hl=zh-TW&gl=TW&ceid=TW:zh-Hant&tbs=qdr:d
+00:42:58  INFO    🛍️  Shopee 台灣熱銷...
+00:43:02  INFO    💬 Reddit 熱賣（本週）...
+00:43:02  INFO    ✅ 生活趨勢完成
+00:43:02  INFO  
+④ 📰  消息面
+00:43:11  WARNING      ⚠️  news.google.com → 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=zh-TW&gl=TW&ceid=TW:zh-Hant
+00:43:16  WARNING      ⚠️  news.google.com → 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=ja&gl=JP&ceid=JP:ja
+00:43:25  WARNING      ⚠️  news.google.com → 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko
+00:43:34  WARNING      ⚠️  news.google.com → 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en
+00:43:35  WARNING      ⚠️  apnews.com → 403 Client Error: Forbidden for url: https://apnews.com/business
+00:43:45  INFO  
+🖥️  產生 HTML 報告...
+00:43:46  INFO  
+✅  HTML：報告_20261229_0043.html
+00:43:46  INFO  ✅  CSV：機會分析_20261229_0043.csv
+00:43:46  INFO  📝  Log：logs/scan_20261229_004206.log
